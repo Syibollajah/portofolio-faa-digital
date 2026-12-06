@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin | FAA DIGITAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>FAA DIGITAL</h2>
+        <p>Panel Admin</p>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#pesanan">Data Pesanan</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Dashboard Admin</h1>
+                <p>Kelola pesanan pelanggan dengan mudah.</p>
+            </div>
+            <span class="admin-label">Administrator</span>
+        </header>
+
+        <section class="stats" id="dashboard">
+            <div class="stat-card">
+                <p>Total Pesanan</p>
+                <h2 id="totalPesanan">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Menunggu</p>
+                <h2 id="totalMenunggu">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Diproses</p>
+                <h2 id="totalDiproses">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Selesai</p>
+                <h2 id="totalSelesai">0</h2>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Tambah Pesanan</h2>
+
+            <form id="formPesanan">
+                <input type="text" id="nama" placeholder="Nama pelanggan" required>
+
+                <input type="text" id="layanan" placeholder="Jenis layanan" required>
+
+                <textarea id="deskripsi" placeholder="Deskripsi pesanan" required></textarea>
+
+                <button type="submit">Tambah Pesanan</button>
+            </form>
+        </section>
+
+        <section class="panel" id="pesanan">
+            <div class="table-heading">
+                <h2>Daftar Pesanan</h2>
+                <input type="search" id="pencarian" placeholder="Cari pelanggan...">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>Layanan</th>
+                            <th>Deskripsi</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="daftarPesanan"></tbody>
+                </table>
+            </div>
+
+            <p id="pesanKosong">Belum ada pesanan.</p>
+        </section>
+
+        <footer>
+            © 2026 FAA DIGITAL — Proyek Portofolio Demo
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
